@@ -32,9 +32,9 @@ def camera(yaw=0.0, pitch=0.0, shift=(0.0, 0.0, 0.0)):
 
 
 def bump(rng, degrees=0.0, metres=0.0):
-    """Knock the camera by exactly `degrees` of turn and `metres` of travel, in random directions.
+    """Knock the camera by `degrees` of turn and `metres` of travel, in random directions.
 
-    Turning keeps the optical centre still, so the new image is a homography of the old one.
+    The optical centre does not move in a turn, so the new image is a homography of the old one.
     Travel changes the viewpoint and creates parallax that no image warp can reproduce.
     """
     t = rng.uniform(0, 2 * np.pi)

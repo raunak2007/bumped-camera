@@ -43,8 +43,8 @@ def err(env, cam, yaw, pitch):
 def test_warp_matches_real_rotation():
     env = scene()
     for yaw, pitch in [(5, 0), (0, 5), (-4, 3), (0, -6)]:
-        warped, untouched = err(env, camera(yaw, pitch), yaw, pitch)
-        assert warped < 0.35 * untouched, (yaw, pitch, warped, untouched)
+        warped, unwarped = err(env, camera(yaw, pitch), yaw, pitch)
+        assert warped < 0.35 * unwarped, (yaw, pitch, warped, unwarped)
 
 
 def test_chunks_are_relative_and_padded():
