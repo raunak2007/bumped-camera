@@ -1,0 +1,8 @@
+mujoco
+torch
+numpy
+matplotlib
+pillow
+imageio
+imageio-ffmpeg
+pytest
